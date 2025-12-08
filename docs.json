@@ -21,6 +21,12 @@
             ]
           },
           {
+            "group": "Guides",
+            "pages": [
+              "guides/how-to-apply-coupon"
+            ]
+          },
+          {
             "group": "Filter Settings",
             "pages": [
               "settings/overview",
